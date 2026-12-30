@@ -1,0 +1,2 @@
+# Drama Catalog Format: {tmdbId}={season}={episode}={lang}={slug},{lang}={slug}
+# Example: 215720=1=1=ko=SlugOne,hi=SlugTwo

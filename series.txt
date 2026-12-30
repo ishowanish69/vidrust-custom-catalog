@@ -1,0 +1,2 @@
+# Series Catalog Format: {tmdbId}={season}={episode}={lang}={slug},{lang}={slug}
+# Example: 1399=1=1=en=SlugOne,hi=SlugTwo

@@ -1,0 +1,4 @@
+# Movie Catalog Format: {tmdbId}={lang}={slug},{lang}={slug}
+# Multiple slugs for same lang: {tmdbId}={lang}={slug1},{slug2}
+# Example: 550=en=SlugOne,hi=SlugTwo
+1291608=hi=QlHMmFh8U
